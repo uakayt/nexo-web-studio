@@ -1,0 +1,23 @@
+NEXO WEB STUDIO — COMO PERSONALIZAR E PUBLICAR
+
+ARQUIVO PRINCIPAL
+index.html — site completo, responsivo e sem dependências externas. Abra no navegador para visualizar.
+
+ANTES DE PUBLICAR
+1. Abra index.html em um editor de texto ou VS Code.
+2. No final do arquivo, localize:
+   const NEXO_WHATSAPP = "5511995431941";
+   O número já está configurado: +55 11 99543-1941. Se quiser alterá-lo futuramente, use o formato 55 + DDD + número, somente dígitos.
+3. Ajuste NEXO_INSTAGRAM se escolher outro @.
+4. Revise os preços, escopo, prazo e condições para garantir que consegue entregar o que está anunciado.
+5. Confirme a disponibilidade do nome NEXO Web Studio e do usuário do Instagram. O nome é provisório e não foi feita pesquisa de marca registrada.
+6. Teste o site no celular e clique nos links.
+
+PUBLICAÇÃO
+O arquivo é estático. Pode ser publicado em hospedagem para sites estáticos, como Netlify, Vercel ou GitHub Pages. Para usar domínio próprio, será necessário registrar e configurar um domínio. Hospedagem/domínio não estão incluídos nos preços anunciados.
+
+IMPORTANTE
+- O botão do WhatsApp já está configurado para +55 11 99543-1941. Teste antes de divulgar.
+- O Instagram sugerido não foi criado automaticamente; crie a conta no aplicativo e confirme se o @ está livre.
+- Os projetos no portfólio são apenas conceitos ilustrativos, não trabalhos de clientes.
+- Não há formulário com envio de dados; o contato principal é pelo WhatsApp após configuração.
