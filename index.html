@@ -73,7 +73,7 @@
       <details><summary>Vocês garantem que vou conseguir mais clientes?</summary><p>Não. Um site ajuda a apresentar seu negócio e facilita o acesso às informações e ao contato, mas não garante vendas, visitas ou posições em mecanismos de busca.</p></details>
     </div></div></section>
     <section class="section" id="contato"><div class="wrap"><div class="cta"><div class="kicker">Vamos conversar?</div><h2>Conte um pouco sobre sua empresa. A próxima etapa pode começar com uma boa conversa.</h2><p>Fale com a NEXO Web Studio para explicar sua ideia e receber uma proposta adequada ao que você precisa.</p><a class="btn btn-primary wa-link" href="#">Conversar pelo WhatsApp ↗</a></div>
-      <div class="contactgrid" style="margin-top:35px"><div><div class="kicker">Atendimento</div><h2 style="font-size:28px">Perto do seu negócio.</h2><p style="color:var(--muted)">Atendimento inicial em Itapevi e região, com possibilidade de conversar online com empresas de outras localidades.</p></div><div class="contactbox"><div class="contactline"><strong>WhatsApp</strong><br><span id="phoneText">Configure seu número antes de publicar</span></div><div class="contactline"><strong>Instagram</strong><br><span id="instagramText">@nexowebstudio — confirmar disponibilidade</span></div><div class="contactline"><strong>Local de atendimento</strong><br>Itapevi – SP e região</div><p>Entre em contato para consultar disponibilidade, escopo e orçamento.</p></div></div>
+      <div class="contactgrid" style="margin-top:35px"><div><div class="kicker">Atendimento</div><h2 style="font-size:28px">Perto do seu negócio.</h2><p style="color:var(--muted)">Atendimento inicial em Itapevi e região, com possibilidade de conversar online com empresas de outras localidades.</p></div><div class="contactbox"><div class="contactline"><strong>WhatsApp</strong><br><span id="phoneText">Configure seu número antes de publicar</span></div><div class="contactline"><strong>Instagram</strong><br><a id="instagramText" href="https://www.instagram.com/nexoweb.studiio/" target="_blank" rel="noopener noreferrer">@nexoweb.studiio</a></div><div class="contactline"><strong>Local de atendimento</strong><br>Itapevi – SP e região</div><p>Entre em contato para consultar disponibilidade, escopo e orçamento.</p></div></div>
     </div></section>
   </main>
   <footer class="footer"><div class="wrap footerinner"><div><strong>NEXO WEB STUDIO</strong><br>Presença digital para negócios.</div><div>© <span id="year"></span> NEXO Web Studio. Todos os direitos reservados.<div class="smallprint">Marca provisória. Confirme disponibilidade antes de uso comercial definitivo.</div></div></div></footer>
@@ -81,7 +81,8 @@
   <script>
     // PERSONALIZE ESTES DADOS ANTES DE PUBLICAR.
     const NEXO_WHATSAPP = "5511995431941"; // WhatsApp informado pelo responsável: +55 11 99543-1941.
-    const NEXO_INSTAGRAM = "@nexowebstudio"; // Confirme/crie o perfil antes de divulgar.
+   const NEXO_INSTAGRAM = "@nexoweb.studiio";
+const NEXO_INSTAGRAM_URL = "https://www.instagram.com/nexoweb.studiio/";
     const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
     menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
     document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
